@@ -278,7 +278,7 @@
                     "language": "SCSS",
                     "license": "CC0-1.0",
                     "last_commit": "2026-11-11T08:51:48Z",
-                    "open_issues": 16,
+                    "open_issues": 17,
                     "owner": "dh-tech",
                     "repo": "awesome-digital-humanities",
                     "stars": 437,
@@ -363,10 +363,10 @@
                     "language": null,
                     "license": "CC0-1.0",
                     "last_commit": "2026-11-18T20:03:15Z",
-                    "open_issues": 27,
+                    "open_issues": 28,
                     "owner": "sacridini",
                     "repo": "Awesome-Geospatial",
-                    "stars": 5397,
+                    "stars": 5399,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -477,7 +477,7 @@
                     "language": null,
                     "license": null,
                     "last_commit": "2026-09-09T08:17:49Z",
-                    "open_issues": 2,
+                    "open_issues": 3,
                     "owner": "wenhwu",
                     "repo": "awesome-remote-sensing-change-detection",
                     "stars": 2383,
@@ -546,7 +546,7 @@
                     "language": "HTML",
                     "license": "CC0-1.0",
                     "last_commit": "2026-05-13T19:36:13Z",
-                    "open_issues": 16,
+                    "open_issues": 17,
                     "owner": "acgeospatial",
                     "repo": "awesome-earthobservation-code",
                     "stars": 1392,
@@ -701,7 +701,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:32:59.819Z",
+    "last_updated": "2026-11-28T20:28:30.137Z",
     "original_repository_info": {
       "archived": false,
       "description": "Historic(al) Maps: Meta guidance, tools, repositories, databases, search engines, and online resources for the exploration of Historic and Historical Maps.",
