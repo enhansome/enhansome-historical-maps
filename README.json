@@ -305,7 +305,7 @@
                     "language": "R",
                     "license": "CC0-1.0",
                     "last_commit": "2026-10-21T19:00:42Z",
-                    "open_issues": 5,
+                    "open_issues": 6,
                     "owner": "zackbatist",
                     "repo": "open-archaeo",
                     "stars": 148,
@@ -333,10 +333,10 @@
                     "language": null,
                     "license": "MIT",
                     "last_commit": "2026-07-21T09:10:54Z",
-                    "open_issues": 156,
+                    "open_issues": 157,
                     "owner": "sshuair",
                     "repo": "awesome-gis",
-                    "stars": 5647,
+                    "stars": 5648,
                     "topics": [
                       "awesome",
                       "geo",
@@ -366,7 +366,7 @@
                     "open_issues": 36,
                     "owner": "sacridini",
                     "repo": "Awesome-Geospatial",
-                    "stars": 5404,
+                    "stars": 5405,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -433,7 +433,7 @@
                     "open_issues": 0,
                     "owner": "mapbox",
                     "repo": "awesome-vector-tiles",
-                    "stars": 2639,
+                    "stars": 2641,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:32:27.568Z"
@@ -507,7 +507,7 @@
                     "open_issues": 19,
                     "owner": "softwareunderground",
                     "repo": "awesome-open-geoscience",
-                    "stars": 1892,
+                    "stars": 1894,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -640,7 +640,7 @@
                     "id": 442888114,
                     "language": null,
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-09T19:24:29Z",
+                    "last_commit": "2026-12-01T12:26:18Z",
                     "open_issues": 0,
                     "owner": "totpero",
                     "repo": "awesome-qgis",
@@ -701,7 +701,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T02:56:23.072Z",
+    "last_updated": "2026-12-02T11:05:45.906Z",
     "original_repository_info": {
       "archived": false,
       "description": "Historic(al) Maps: Meta guidance, tools, repositories, databases, search engines, and online resources for the exploration of Historic and Historical Maps.",
@@ -710,7 +710,7 @@
       "language": "HTML",
       "license": "CC-BY-SA-4.0",
       "last_commit": "2026-11-22T09:41:16Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "stark1tty",
       "repo": "awesome-historical-maps",
       "stars": 124,
